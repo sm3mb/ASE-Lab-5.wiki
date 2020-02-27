@@ -20,6 +20,7 @@ S3 :
 *	We can customize the bucket permissions on who can access the storage objects.
 *	Bucket Policies can be written to make the bucket public.
 *	Below is the bucket policy that I have used to make the static site as Public.
+
 {
     "Version": "2012-10-17",
     "Statement": [
@@ -32,6 +33,7 @@ S3 :
         }
     ]
 }
+
 Steps to Host Static Site :
 
 *	Login to your AWS Account
